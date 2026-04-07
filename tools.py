@@ -44,6 +44,42 @@ RESTAURANT_DB: Dict[str, List[dict]] = {
             "Price": 220000,
         },
     ],
+    "Cầu Giấy": [
+        {
+            "RestaurantName": "Phở Cuốn Ngũ Xã 2",
+            "Food": "Phở cuốn bò xào",
+            "Price": 90000,
+        },
+        {
+            "RestaurantName": "Bún Riêu Cua Quan Hoa",
+            "Food": "Bún riêu cua đặc biệt",
+            "Price": 80000,
+        },
+    ],
+    "Thanh Xuân": [
+        {
+            "RestaurantName": "Bún Bò Huế Nguyễn Trãi",
+            "Food": "Bún bò Huế tô lớn",
+            "Price": 85000,
+        },
+        {
+            "RestaurantName": "Lẩu Thái Royal City",
+            "Food": "Lẩu Thái hải sản",
+            "Price": 240000,
+        },
+    ],
+    "Hoàng Mai": [
+        {
+            "RestaurantName": "Bánh Cuốn Tân Mai",
+            "Food": "Bánh cuốn chả quế",
+            "Price": 55000,
+        },
+        {
+            "RestaurantName": "Bún Cá Đền Lừ",
+            "Food": "Bún cá rô đồng",
+            "Price": 75000,
+        },
+    ],
 }
 
 
